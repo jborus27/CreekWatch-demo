@@ -15,16 +15,16 @@ Note that this app is not yet available on any App Store.
 CreekWatch is a form app designed for users to easily record and submit their observations about different bodies of water. As such, the app guides you through different forms screens for user evaluation:
 <img width="1920" height="1080" alt="creek watch mockups" src="https://github.com/user-attachments/assets/2b60ab6a-8bd9-454a-96f0-80bcb3c109c4" />
 
-Key features include:
-* Easy-to-use sliders for evaluating different aspects of water body
+##### Key features include:
+###### Easy-to-use sliders for evaluating different aspects of water body
 <img height="625" alt="ScreenRecording2026-12-09at9 28 23PM-ezgif com-video-to-gif-converter-2" src="https://github.com/user-attachments/assets/86951c06-fed7-4fa7-927c-7336949d0657" /> 
-* Offline auto-fill function for water body names 
+###### Offline auto-fill function for water body names 
 <img height="625" alt="ScreenRecording2026-12-09at9 28 23PM-ezgif com-video-to-gif-converter" src="https://github.com/user-attachments/assets/1ed4815c-5c0b-4e53-a034-f329223f6d81" /> 
-* Ability to take & upload photos 
+###### Ability to take & upload photos 
 <img height="625" alt="ScreenRecording2026-12-09at9 28 23PM-ezgif com-video-to-gif-converter-3" src="https://github.com/user-attachments/assets/446b01ab-27aa-482e-8691-f0d44fd0e02f" /> 
-* Automatic weather & location collecting, with offline options
-* Offline-first approach, allowing users to collect data first and upload it later
-* KMP design for iOS and Android usage
+###### Automatic weather & location collecting, with offline options
+###### Offline-first approach, allowing users to collect data first and upload it later
+###### KMP design for iOS and Android usage
 
 # **Software** 
 
