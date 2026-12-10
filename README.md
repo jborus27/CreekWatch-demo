@@ -17,7 +17,11 @@ CreekWatch is a form app designed for users to easily record and submit their ob
 
 Key features include:
 * Easy-to-use sliders for evaluating aspects
+<img width="692" height="1548" alt="ScreenRecording2026-12-09at9 28 23PM-ezgif com-video-to-gif-converter-2" src="https://github.com/user-attachments/assets/86951c06-fed7-4fa7-927c-7336949d0657" />
 * Offline auto-fill function for water body names
+* <img width="692" height="1548" alt="ScreenRecording2026-12-09at9 28 23PM-ezgif com-video-to-gif-converter" src="https://github.com/user-attachments/assets/1ed4815c-5c0b-4e53-a034-f329223f6d81" />
+* Ability to take & upload photos
+<img width="692" height="1548" alt="ScreenRecording2026-12-09at9 28 23PM-ezgif com-video-to-gif-converter-3" src="https://github.com/user-attachments/assets/446b01ab-27aa-482e-8691-f0d44fd0e02f" />
 * Automatic weather & location collecting, with offline options
 * Offline-first approach, allowing users to collect data first and upload it later
 * KMP design for iOS and Android usage
